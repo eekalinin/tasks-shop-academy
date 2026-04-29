@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Практический тренинг по монтажу строительных материалов | ТЕХНОНИКОЛЬ</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar">
+        <a class="brand" href="#" aria-label="ТЕХНОНИКОЛЬ">
+          <span class="brand-mark">TN</span>
+          <span class="brand-text">ТЕХНОНИКОЛЬ</span>
+        </a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#">Каталог</a>
+          <a href="#">Наши сервисы</a>
+          <a href="#">Доставка</a>
+          <a href="#">Оплата</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button" type="button" aria-label="Выбранный город">Рязань</button>
+          <button class="primary-small" type="button">Корзина</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-shell">
+        <div class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="#">Официальный сайт ТЕХНОНИКОЛЬ</a>
+          <span>/</span>
+          <a href="#">Наши сервисы</a>
+          <span>/</span>
+          <span>Практический тренинг</span>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-intro">
+            <div class="eyebrow-row">
+              <span class="badge badge-red">Код товара: 616809</span>
+              <span class="badge">Документы после тренинга</span>
+              <span class="rating">5.0 · 1 отзыв</span>
+            </div>
+            <h1>Практический тренинг по монтажу строительных материалов</h1>
+            <p class="lead">
+              Интенсивная отработка навыков для монтажников и бригадиров, которые работают с
+              материалами ТЕХНОНИКОЛЬ. Вместо длительных лекций - концентрация на слабых местах:
+              узлах примыканий, проходках и сложных элементах.
+            </p>
+            <div class="signal-grid" aria-label="Ключевые параметры">
+              <div>
+                <strong>1-3 дня</strong>
+                <span>формат под уровень группы</span>
+              </div>
+              <div>
+                <strong>13+ лет</strong>
+                <span>средний опыт руководителей УЦ</span>
+              </div>
+              <div>
+                <strong>12 городов</strong>
+                <span>и выезд к заказчику по России</span>
+              </div>
+            </div>
+            <div class="hero-media">
+              <div class="product-gallery" aria-label="Фотографии практического тренинга">
+                <img
+                  class="gallery-main"
+                  src="https://shop.tn.ru/media/catalog/product/1/_/1_1.jpg"
+                  alt="Практический тренинг по монтажу строительных материалов"
+                />
+                <img
+                  src="https://shop.tn.ru/media/catalog/product/2/_/2_2.jpg"
+                  alt="Зона учебного центра ТЕХНОНИКОЛЬ"
+                />
+                <img
+                  src="https://shop.tn.ru/media/catalog/product/3/_/3_3.jpg"
+                  alt="Практическая отработка монтажа"
+                />
+              </div>
+              <div class="media-note">
+                <img
+                  class="certificate-thumb"
+                  src="docx_media/image1.png"
+                  alt="Сертификат после прохождения тренинга"
+                />
+                <strong>Минимум теории, максимум практики.</strong>
+                Участники самостоятельно выполняют монтаж на стендах под контролем эксперта.
+              </div>
+            </div>
+          </article>
+
+          <aside class="order-card" aria-label="Форма заказа тренинга">
+            <div class="order-card-header">
+              <span>Оформление тренинга</span>
+              <strong id="priceTitle">от 30 000 ₽</strong>
+            </div>
+
+            <form id="trainingForm">
+              <fieldset class="segmented-field">
+                <legend>Вид тренинга</legend>
+                <label>
+                  <input type="radio" name="trainingType" value="center" checked />
+                  <span>В учебном центре</span>
+                </label>
+                <label>
+                  <input type="radio" name="trainingType" value="onsite" />
+                  <span>На выезде</span>
+                </label>
+              </fieldset>
+
+              <label class="field" id="locationWrap">
+                <span id="locationLabel">Место проведения</span>
+                <select id="locationSelect" name="location"></select>
+              </label>
+
+              <label class="field hidden" id="customAddressWrap">
+                <span>Адрес площадки заказчика</span>
+                <input
+                  id="customAddress"
+                  name="customAddress"
+                  type="text"
+                  placeholder="Город, улица, объект или производство"
+                />
+              </label>
+
+              <label class="field">
+                <span>Содержание тренинга</span>
+                <select id="contentSelect" name="content">
+                  <option value="practical">Практический тренинг, 3 дня</option>
+                  <option value="knowledge">Проверка знаний, день</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Тема тренинга</span>
+                <select id="topicSelect" name="topic"></select>
+              </label>
+
+              <div class="field" id="participantsWrap">
+                <span>Количество слушателей</span>
+                <div class="stepper" role="group" aria-label="Количество слушателей">
+                  <button class="stepper-button" id="participantsMinus" type="button" aria-label="Уменьшить количество слушателей">-</button>
+                  <output id="participantsValue" for="participantsInput">2 человека</output>
+                  <button class="stepper-button" id="participantsPlus" type="button" aria-label="Увеличить количество слушателей">+</button>
+                </div>
+                <input id="participantsInput" name="participants" type="hidden" value="2" />
+              </div>
+
+              <div class="price-box" aria-live="polite">
+                <span class="price-label">Стоимость</span>
+                <strong id="priceValue">от 30 000 ₽</strong>
+                <p id="priceNote">
+                  Для тренинга в учебном центре стоимость зависит от темы, локации и количества
+                  слушателей. Минимальная группа - от двух человек.
+                </p>
+              </div>
+
+              <ul class="documents-list">
+                <li>Сертификат установленного образца</li>
+                <li>Удостоверение сертифицированного специалиста ТЕХНОНИКОЛЬ</li>
+              </ul>
+
+              <button class="cta-button" id="submitButton" type="submit">В корзину</button>
+              <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="section-inner two-column">
+          <div>
+            <p class="section-kicker">О тренинге</p>
+            <h2>Практика на реальных узлах, а не пересказ инструкции</h2>
+          </div>
+          <div class="body-copy">
+            <p>
+              В зависимости от выбранного направления участники работают с битумными кровельными
+              материалами и ПВХ-мембранами, гибкой черепицей, фасадными системами, мастиками или
+              гидроизоляционными материалами для подземных конструкций.
+            </p>
+            <p>
+              Учебные центры снабжены инструментами и материалами для отработки навыков монтажа.
+              Для выездного формата тренинг организуется на объекте или производственной площадке
+              заказчика в любом городе России.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-inner">
+        <div class="section-head">
+          <p class="section-kicker">Задачи</p>
+          <h2>Какие проблемы решает тренинг</h2>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card">
+            <span>01</span>
+            <h3>Рекламации от заказчиков</h3>
+            <p>Отработка сложных узлов помогает исключить типичные ошибки и повторные выезды.</p>
+          </article>
+          <article class="problem-card">
+            <span>02</span>
+            <h3>Низкая скорость монтажа</h3>
+            <p>Понятная последовательность операций сокращает время работы на объекте.</p>
+          </article>
+          <article class="problem-card">
+            <span>03</span>
+            <h3>Разрыв между теорией и практикой</h3>
+            <p>Участники не только слушают, но и выполняют монтаж на учебных стендах.</p>
+          </article>
+          <article class="problem-card">
+            <span>04</span>
+            <h3>Подтверждение квалификации</h3>
+            <p>Сертификат усиливает аргументы в тендерах и влияет на рейтинг подрядчика.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band light">
+        <div class="section-inner audience-layout">
+          <div>
+            <p class="section-kicker">Кому подойдет</p>
+            <h2>Для команд, которые отвечают за качество монтажа</h2>
+          </div>
+          <ul class="audience-list">
+            <li>
+              <strong>Руководителям строительных компаний</strong>
+              <span>для повышения квалификации бригад.</span>
+            </li>
+            <li>
+              <strong>Бригадирам и опытным монтажникам</strong>
+              <span>для подтверждения уровня мастерства.</span>
+            </li>
+            <li>
+              <strong>Специалистам технического надзора</strong>
+              <span>для контроля качества работ на объекте.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-inner">
+        <div class="section-head">
+          <p class="section-kicker">Процесс</p>
+          <h2>Как заказать тренинг</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span>1</span>
+            <h3>Оформите заявку</h3>
+            <p>Выберите формат, место проведения, тему и количество слушателей.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Согласуйте дату</h3>
+            <p>Руководитель учебного центра обсудит формат и дату тренинга.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Оплатите заказ</h3>
+            <p>Для тренинга в УЦ оплата проходит через интернет-магазин shop.tn.ru.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Получите документы</h3>
+            <p>Закрывающие документы отправляются в течение трех рабочих дней.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="section-inner docs-layout">
+          <div>
+            <p class="section-kicker">Документы</p>
+            <h2>Подтверждение после прохождения тренинга</h2>
+            <p class="body-copy">
+              После успешной аттестации участники получают сертификат и удостоверение
+              сертифицированного специалиста ТЕХНОНИКОЛЬ по выбранному направлению.
+            </p>
+          </div>
+          <figure class="certificate-frame">
+            <img src="docx_media/image1.png" alt="Образец сертификата практического тренинга" />
+            <figcaption>Образец сертификата</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section-inner">
+        <div class="section-head">
+          <p class="section-kicker">FAQ</p>
+          <h2>Ответы на частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Что нужно взять с собой?</summary>
+            <p>
+              Дополнительно брать ничего не нужно. Учебные центры ТЕХНОНИКОЛЬ оснащены всем
+              необходимым для проведения тренинга.
+            </p>
+          </details>
+          <details>
+            <summary>Нужен ли пропуск?</summary>
+            <p>
+              В Рязани и Хабаровске пропуск заранее оформляет руководитель учебного центра. Для
+              оформления потребуется паспорт.
+            </p>
+          </details>
+          <details>
+            <summary>Есть ли парковка?</summary>
+            <p>Наличие парковки можно уточнить у руководителя выбранного учебного центра.</p>
+          </details>
+          <details>
+            <summary>Сколько человек может прийти на тренинг?</summary>
+            <p>
+              Тренинг проводится при наборе группы от двух человек. Максимальный размер зависит от
+              темы и конкретного учебного центра.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section-band light">
+        <div class="section-inner">
+          <div class="section-head compact">
+            <p class="section-kicker">География</p>
+            <h2>Адреса и контакты учебных центров</h2>
+          </div>
+          <div class="table-shell">
+            <table>
+              <thead>
+                <tr>
+                  <th>Город</th>
+                  <th>Адрес</th>
+                  <th>Руководитель</th>
+                  <th>Контакты</th>
+                  <th>Карта</th>
+                </tr>
+              </thead>
+              <tbody id="centersTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
